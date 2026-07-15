@@ -1,8 +1,8 @@
 <div align="center">
 
-# FCC Crystal Surface Models
+![Overview of the FCC crystal surface models](Images/fcc_surfaces.png)
 
-### Hands-on models of the FCC (111), FCC (110), and FCC (100) surfaces
+## Hands-on models of the FCC (111), FCC (110), and FCC (100) surfaces
 
 [![Printables](https://img.shields.io/badge/Printables-Download%20models-fa6831?logo=printables\&logoColor=white)](https://www.printables.com/model/1781767-fcc-crystal-surface-models-111-110-100-ball-stacki)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
@@ -13,7 +13,7 @@
 
 </div>
 
-![Overview of the FCC crystal surface models](Images/fcc-surfaces.png)
+
 
 ## About the project
 
@@ -138,6 +138,8 @@ Possible contributions include:
 * Submitting fixes or improvements through a pull request
 
 <div align="center">
+
+---
 
 Made for classrooms, demonstrations, and anyone interested in making crystallography tangible.
 
