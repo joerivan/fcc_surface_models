@@ -13,9 +13,7 @@
 
 </div>
 
-<!-- Replace the path below with the filename of your preferred overview photograph or render. -->
-
-![Overview of the FCC crystal surface models](Images/fcc-surface-models-overview.jpg)
+![Overview of the FCC crystal surface models](Images/fcc-surfaces.png)
 
 ## About the project
 
