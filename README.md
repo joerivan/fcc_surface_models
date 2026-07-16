@@ -5,7 +5,7 @@
 ## Hands-on models of the FCC (111), FCC (110), and FCC (100) surfaces
 
 [![Printables](https://img.shields.io/badge/Printables-Download%20models-fa6831?logo=printables\&logoColor=white)](https://www.printables.com/model/1781767-fcc-crystal-surface-models-111-110-100-ball-stacki)
-[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![File format](https://img.shields.io/badge/format-3MF-8a2be2)
 
 **Build, compare, and explore crystallographic surfaces using 3D-printed trays and 8 mm metal balls.**
